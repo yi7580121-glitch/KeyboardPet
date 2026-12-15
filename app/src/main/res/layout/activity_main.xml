@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="键盘宠物设置"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 启用开关 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="启用悬浮窗"
+                android:textSize="16sp" />
+            <Switch
+                android:id="@+id/switch_enabled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <!-- 无障碍服务入口 -->
+        <Button
+            android:id="@+id/btn_accessibility"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="开启无障碍服务"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 预览 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="表情预览"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+        <ImageView
+            android:id="@+id/preview_image"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/app_name"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 表情切换按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+            <Button
+                android:id="@+id/btn_expr_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="表情1"
+                android:layout_marginEnd="4dp" />
+            <Button
+                android:id="@+id/btn_expr_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="表情2"
+                android:layout_marginEnd="4dp" />
+            <Button
+                android:id="@+id/btn_expr_3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="表情3"
+                android:layout_marginEnd="4dp" />
+            <Button
+                android:id="@+id/btn_expr_4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="表情4" />
+        </LinearLayout>
+
+        <!-- 大小滑块 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="宠物大小"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+        <TextView
+            android:id="@+id/text_size_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="120 dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+        <SeekBar
+            android:id="@+id/seek_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 水平偏移滑块 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="水平偏移"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+        <TextView
+            android:id="@+id/text_offset_x_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+        <SeekBar
+            android:id="@+id/seek_offset_x"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 垂直偏移滑块 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="垂直偏移"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+        <TextView
+            android:id="@+id/text_offset_y_value"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 dp"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+        <SeekBar
+            android:id="@+id/seek_offset_y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 本地测试输入框 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="本地测试输入（打字触发 Q 弹）"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+        <EditText
+            android:id="@+id/test_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="在这里输入文字测试..."
+            android:inputType="text"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

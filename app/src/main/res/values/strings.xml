@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">键盘宠物</string>
+    <string name="accessibility_desc">用于监听键盘弹出状态、读取输入框文本，并在键盘顶部显示宠物悬浮窗。</string>
+</resources>
